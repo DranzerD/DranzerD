@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./lab-header.svg" width="100%" alt="Sarana Gnanojval — DranzerD Systems Lab. Software engineering and applied AI/ML. PES University, Bengaluru, Class of 2027." />
+  <img src="./lab-header.svg?rev=e0df9ab" width="100%" alt="Sarana Gnanojval — DranzerD Systems Lab. Software engineering and applied AI/ML. PES University, Bengaluru, Class of 2027." />
 </div>
 
 <div align="center">
