@@ -1,56 +1,78 @@
-<!-- DranzerD Systems Lab — custom assets are stored alongside this README. -->
 <div align="center">
-  <img src="./lab-header.svg" width="100%" alt="Sarana Gnanojval — DranzerD Systems Lab. Intelligent software. Reliable systems. Measured, not assumed." />
+  <img src="./lab-header.svg" width="100%" alt="Sarana Gnanojval — DranzerD Systems Lab. Software engineering and applied AI/ML. PES University, Bengaluru, Class of 2027." />
 </div>
 
-### I build systems that can be tested, not just demonstrated.
+<div align="center">
 
-Final-year CSE (AI & ML) student at PES University, Bengaluru. My work spans retrieval-augmented generation, ML evaluation, incident investigation and full-stack engineering. I care about the evidence behind a result as much as the result itself.
+[Portfolio](https://portfolio-dranzerds-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sarana-gnanojval/) · [All repositories](https://github.com/DranzerD?tab=repositories)
 
-## 01 / The lab
+**LeetCode Knight** · **650+ problems solved** · **1950+ contest rating** · **Top 3% globally in contests**
 
-<img src="./lab-map.svg" width="100%" alt="Project map: MeetingSynth and CellSelect for intelligent systems; OpsPilot and Faultline for reliable infrastructure; AlumniConnect and CampaignFlow for applied software." />
+*Open to Software Engineering and ML/AI Engineering internships — Bengaluru or remote.*
 
-| Project | Engineering problem |
+</div>
+
+## I build systems that can be tested, not just demonstrated.
+
+My work focuses on backend systems, retrieval-augmented generation, ML evaluation and full-stack engineering — with an emphasis on measurable results, reliable behavior and reproducible experiments.
+
+## Selected projects
+
+### [MeetingSynth](https://github.com/DranzerD/MEETING-SYNTH) — Evidence-grounded meeting intelligence
+
+A meeting analysis platform that generates summaries, decisions and action items, and answers questions across meeting transcripts with traceable citations.
+
+- Built a retrieval pipeline using embeddings, cross-encoder reranking and a relevance-based refusal gate.
+- Achieved **1.00 Recall@5** and **0.967 MRR** on the project's retrieval evaluation set; implemented **185 tests**.
+- **Stack:** Next.js, TypeScript, FastAPI, ChromaDB, sentence-transformers.
+
+### [AlumniConnect](https://github.com/DranzerD/AlumniConnect) — Multi-tenant networking platform
+
+A full-stack platform for alumni directories, messaging, mentorship, job listings and events across multiple colleges.
+
+- Implemented role-based authorization, tenant isolation, JWT-based sessions and atomic event registrations.
+- Validated application behavior with **109 end-to-end API checks**.
+- **Stack:** Next.js, React, TypeScript, SQLite.
+
+### [OpsPilot](https://github.com/DranzerD/OpsPilot) — AI-assisted incident investigation
+
+An experimental agent that investigates simulated microservice incidents using metrics, logs and distributed traces.
+
+- Tool access improved top-1 diagnosis accuracy from **76% to 86%** on development faults; a tuned rules baseline still performed better.
+- Verified **92/92 evidence citation IDs** against the evidence ledger (citation validity, not a guarantee of semantic correctness).
+- **Stack:** Python, FastAPI, OpenTelemetry, Prometheus, DuckDB.
+
+## More engineering work
+
+| Project | What it demonstrates |
 | :--- | :--- |
-| [**MeetingSynth ↗**](https://github.com/DranzerD/MEETING-SYNTH) | Answer questions over meeting transcripts with traceable evidence, reranking and a refusal gate. |
-| [**OpsPilot ↗**](https://github.com/DranzerD/OpsPilot) | Investigate simulated microservice incidents using metrics, logs, traces and a verifiable evidence ledger. |
-| [**AlumniConnect ↗**](https://github.com/DranzerD/AlumniConnect) | Build a multi-college networking platform with role-based access, tenant isolation and transactional event registration. |
-| [**CampaignFlow ↗**](https://github.com/DranzerD/CampaignFlow) | Handle asynchronous ad events, concurrent budget enforcement and idempotent processing in Go. |
-| [**Faultline ↗**](https://github.com/DranzerD/Faultline) | Transform noisy system logs into structured failure signatures and automated triage reports. |
-| [**CellSelect ↗**](https://github.com/DranzerD/handover-ml) | Prioritize cellular validation tests under a limited lab-time budget using ML. |
+| [**CampaignFlow**](https://github.com/DranzerD/CampaignFlow) | Asynchronous event processing, atomic budget enforcement and idempotency in Go, RabbitMQ and Redis. |
+| [**CellSelect**](https://github.com/DranzerD/handover-ml) | ML-driven test prioritization: **93.9% fault retention** at **20% of lab time** on a synthetic benchmark. |
+| [**Faultline**](https://github.com/DranzerD/Faultline) | Log processing, structured failure signatures and automated incident triage. |
 
-## 02 / What the experiments found
+*Reported metrics refer to the individual project evaluation environments, not production performance. See the repositories for methodology, baselines and limitations.*
 
-> Building a demo is the start. Measuring failure is the interesting part.
+<details>
+<summary>Explore the full project map</summary>
 
-| Experiment | Result | Context |
-| :--- | :--- | :--- |
-| MeetingSynth retrieval | **1.00 Recall@5 · 0.967 MRR** | Project retrieval evaluation set |
-| OpsPilot tool access | **86% vs. 76%** top-1 accuracy | Tools vs. no tools on development faults; tuned rules baseline performed better than the agent |
-| OpsPilot evidence checks | **92 / 92** valid citation IDs | Checked against the evidence ledger; not a guarantee of semantic correctness |
-| CellSelect test selection | **93.9%** fault retention | Synthetic benchmark at 20% of lab time |
+<img src="./lab-map.svg" width="100%" alt="Six projects grouped by intelligent systems, infrastructure and applied software." />
 
-<sub>Experimental results, not production guarantees. Repositories contain the evaluation details, baselines and limitations.</sub>
+</details>
 
-## 03 / The toolkit
+## Technical toolkit
 
-```text
-Languages          Python · C++ · Go · TypeScript · JavaScript
-AI / ML            PyTorch · scikit-learn · embeddings · RAG
-Application        Next.js · React · FastAPI · Node.js
-Data               PostgreSQL · SQLite · DuckDB · ChromaDB · Redis
-Infrastructure     Docker · RabbitMQ · OpenTelemetry · Prometheus
-```
-
-## 04 / Activity
-
-[Explore all repositories →](https://github.com/DranzerD?tab=repositories) · [GitHub contribution history →](https://github.com/DranzerD)
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python, C++, Go, TypeScript, JavaScript, SQL |
+| Backend & frontend | FastAPI, Node.js, Next.js, React |
+| AI & ML | PyTorch, scikit-learn, embeddings, RAG, retrieval evaluation |
+| Data & infrastructure | PostgreSQL, SQLite, DuckDB, ChromaDB, Redis, RabbitMQ, Docker |
+| Observability | OpenTelemetry, Prometheus |
 
 ---
 
 <div align="center">
-  <b>DRANZERD / SYSTEMS LAB</b><br />
-  <sub>Build → Evaluate → Iterate</sub><br />
-  <sub>Open to Software Engineering and AI/ML opportunities.</sub>
+
+**Build → Evaluate → Iterate**
+
 </div>
